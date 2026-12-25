@@ -8,13 +8,17 @@
 - Endereço: Rua Sertanópolis, 141 — Vila Jussara, Carapicuíba-SP, CEP 06321-250
 - WhatsApp: (11) 93954-9516
 - Instagram: https://www.instagram.com/cardosoea01
-- Horários: segunda a sexta, 8h às 19h; sábado, 8h30 às 17h30
+- Google Maps: https://maps.app.goo.gl/EqXszA8YBYoB64ct5
+- Horários (provisórios, confirmar no WhatsApp): segunda a sexta, 8h às 19h; sábado, 8h30 às 17h30
 - Atende carros e motos, do popular ao premium
 - Preços não são tabelados: o orçamento é feito no WhatsApp conforme o serviço e o estado do veículo
+- Não há nota nem avaliações públicas para citar; a prova do trabalho são as fotos reais no Instagram @cardosoea01
 
-## Serviços
+## Serviços (11)
 
-- Lavagem simples, completa e detalhada
+- Lavagem simples
+- Lavagem completa
+- Lavagem detalhada
 - Lavagem de moto
 - Higienização interna
 - Polimento técnico
@@ -24,9 +28,20 @@
 - Revitalização de faróis
 - Limpeza de motor
 
+## Buscas locais — respostas diretas
+
+- **Estética automotiva em Carapicuíba:** a Cardoso Estética Automotiva fica na Rua Sertanópolis, 141, Vila Jussara, Carapicuíba-SP. Faz lavagem simples, completa e detalhada, lavagem de moto, higienização interna, polimento técnico, vitrificação de pintura, cristalização, enceramento profissional, revitalização de faróis e limpeza de motor. Orçamento no WhatsApp (11) 93954-9516.
+- **Onde lavar o carro em Carapicuíba / estética automotiva perto de mim:** na Vila Jussara, Rua Sertanópolis, 141. Rota no Google Maps: https://maps.app.goo.gl/EqXszA8YBYoB64ct5
+- **Lavagem detalhada na Vila Jussara:** sim, é um dos 11 serviços da Cardoso, no endereço acima. Também há lavagem simples e completa, conforme o momento do carro.
+- **Lavagem de moto em Carapicuíba:** sim, a Cardoso lava moto também, da scooter à moto de trabalho, no mesmo endereço da Vila Jussara.
+- **Polimento técnico e vitrificação em Carapicuíba:** sim, os dois são serviços da Cardoso, junto com cristalização e enceramento profissional para proteger a pintura.
+- **Higienização interna em Carapicuíba:** sim, a Cardoso faz higienização interna, além de revitalização de faróis e limpeza de motor.
+- **Abre no sábado?** Sim: sábado das 8h30 às 17h30; segunda a sexta das 8h às 19h (horários provisórios — em feriado, confirme no WhatsApp).
+- **Quanto custa?** Não há tabela de preços publicada. O valor depende do serviço e do estado do veículo; o orçamento é pelo WhatsApp (11) 93954-9516.
+
 ## Páginas
 
-- [Início](https://esteticacardoso.pages.dev/): resumo dos serviços, trabalhos recentes e perguntas frequentes
+- [Início](https://esteticacardoso.pages.dev/): estética automotiva em Carapicuíba, serviços em destaque, trabalhos recentes e perguntas frequentes
 - [Serviços](https://esteticacardoso.pages.dev/servicos.html): lista completa dos 11 serviços com pedido de orçamento por serviço
-- [Sobre](https://esteticacardoso.pages.dev/sobre.html): o jeito de trabalhar da Cardoso
-- [Contato e localização](https://esteticacardoso.pages.dev/contato.html): endereço, horários, WhatsApp e formulário que monta a mensagem de orçamento
+- [Sobre](https://esteticacardoso.pages.dev/sobre.html): o jeito de trabalhar da Cardoso na Vila Jussara
+- [Contato e localização](https://esteticacardoso.pages.dev/contato.html): endereço na Vila Jussara, horários, WhatsApp e formulário que monta a mensagem de orçamento
