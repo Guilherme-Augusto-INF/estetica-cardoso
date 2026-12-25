@@ -1,0 +1,32 @@
+# Cardoso Estética Automotiva
+
+> Estética automotiva em Carapicuíba-SP: lavagem detalhada, polimento técnico, vitrificação de pintura, higienização interna e lavagem de moto, na Vila Jussara. Orçamento direto no WhatsApp.
+
+## Fatos do negócio
+
+- Nome: Cardoso Estética Automotiva
+- Endereço: Rua Sertanópolis, 141 — Vila Jussara, Carapicuíba-SP, CEP 06321-250
+- WhatsApp: (11) 93954-9516
+- Instagram: https://www.instagram.com/cardosoea01
+- Horários: segunda a sexta, 8h às 19h; sábado, 8h30 às 17h30
+- Atende carros e motos, do popular ao premium
+- Preços não são tabelados: o orçamento é feito no WhatsApp conforme o serviço e o estado do veículo
+
+## Serviços
+
+- Lavagem simples, completa e detalhada
+- Lavagem de moto
+- Higienização interna
+- Polimento técnico
+- Vitrificação de pintura
+- Cristalização
+- Enceramento profissional
+- Revitalização de faróis
+- Limpeza de motor
+
+## Páginas
+
+- [Início](https://esteticacardoso.pages.dev/): resumo dos serviços, trabalhos recentes e perguntas frequentes
+- [Serviços](https://esteticacardoso.pages.dev/servicos.html): lista completa dos 11 serviços com pedido de orçamento por serviço
+- [Sobre](https://esteticacardoso.pages.dev/sobre.html): o jeito de trabalhar da Cardoso
+- [Contato e localização](https://esteticacardoso.pages.dev/contato.html): endereço, horários, WhatsApp e formulário que monta a mensagem de orçamento
