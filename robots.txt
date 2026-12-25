@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://estetica-cardoso.pages.dev/sitemap.xml
