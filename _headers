@@ -9,3 +9,7 @@
   Cache-Control: public, max-age=300, must-revalidate
 /js/*
   Cache-Control: public, max-age=300, must-revalidate
+/teste
+  X-Robots-Tag: noindex, nofollow
+/teste.html
+  X-Robots-Tag: noindex, nofollow
