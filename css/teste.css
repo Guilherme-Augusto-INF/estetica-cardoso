@@ -232,6 +232,18 @@ h3{font-size:1.25rem;font-weight:750}
 .lightbox-fechar:hover{background:var(--vermelho-escuro)}
 .lightbox-fechar svg{width:22px;height:22px}
 
+/* parallax de rolagem (Theatre.js, js/teste-motion.js): só transform via scrub.
+   Entrada do hero é CSS puro, só transform — o texto pinta de imediato, sem
+   opacity:0 (lição 22/12); o parallax move o contêiner, a entrada move os filhos. */
+.hero-conteudo>*{animation:entra-hero .85s cubic-bezier(.22,1,.36,1) both}
+.hero-conteudo>*:nth-child(2){animation-delay:.09s}
+.hero-conteudo>*:nth-child(3){animation-delay:.18s}
+@keyframes entra-hero{from{transform:translateY(24px)}to{transform:translateY(0)}}
+/* folga p/ a foto do hero atrasar +70px sem abrir vão: marcada pelo
+   js/teste-boot.js antes da 1ª pintura (sem CLS); sem movimento, layout puro */
+html.parallax-ativo .hero-foto{top:-85px;height:calc(100% + 170px);will-change:transform}
+html.parallax-ativo .hero-conteudo{will-change:transform}
+
 /* responsivo */
 @media (max-width:1020px){
   .veiculos,.pacotes-grade{grid-template-columns:repeat(2,1fr)}
@@ -268,6 +280,6 @@ h3{font-size:1.25rem;font-weight:750}
 @media (max-width:380px){h1{font-size:2.12rem}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
-  .marcas-trilha,.galeria,.avaliacoes-grupo{animation:none}
+  .marcas-trilha,.galeria,.avaliacoes-grupo,.hero-conteudo>*{animation:none}
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
 }
