@@ -1,4 +1,4 @@
-/* Réplica isolada de testes — /teste (noindex). Sem envio de dados. */
+/* /teste isolada (noindex): estrutura da réplica, identidade da nossa Cardoso. Sem envio de dados. */
 (function () {
   "use strict";
 
