@@ -12,7 +12,8 @@
 <link rel="preload" href="assets/fonts/archivo-italica.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/barlow-700.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/teste.css?v=5">
+<link rel="stylesheet" href="css/teste.css?v=6">
+<script src="js/teste-boot.js?v=1"></script>
 </head>
 <body>
 <header class="topo">
@@ -40,9 +41,9 @@
 <main id="inicio">
   <!-- HERO -->
   <section class="hero">
-    <img class="hero-foto" src="assets/teste/hero.webp" alt="" width="1440" height="1920" fetchpriority="high">
+    <img class="hero-foto" data-px-de="0" data-px-para="70" data-px-faixa="hero" src="assets/teste/hero.webp" alt="" width="1440" height="1920" fetchpriority="high">
     <div class="hero-veu" aria-hidden="true"></div>
-    <div class="wrap hero-conteudo">
+    <div class="wrap hero-conteudo" data-px-de="0" data-px-para="-30" data-px-faixa="hero">
       <h1>Serviços de <span class="vermelho">alto padrão</span><span class="h1-linha2">para o seu carro</span></h1>
       <p class="hero-sub">Cuidado detalhado, produtos de alta qualidade e acabamento de showroom para o seu carro sair daqui como novo.</p>
       <a class="btn-vermelho" href="#pacotes">Ver serviços</a>
@@ -76,7 +77,7 @@
   <!-- QUEM COMANDA -->
   <section class="secao quem">
     <div class="wrap quem-grade">
-      <div class="quem-texto">
+      <div class="quem-texto" data-px-de="12" data-px-para="-12">
         <h2>Miguel <span class="vermelho">Cardoso</span></h2>
         <p>À frente da Cardoso, Miguel conduz cada atendimento com mão de obra especializada e olhar clínico para o detalhe. Da limpeza detalhada interna e externa ao polimento técnico e à proteção de pintura, seu carro passa por um processo minucioso, recebendo o cuidado e o acabamento que merece.</p>
         <div class="selos">
@@ -94,7 +95,7 @@
           </a>
         </div>
       </div>
-      <figure class="quem-foto">
+      <figure class="quem-foto" data-px-de="30" data-px-para="-30">
         <img src="assets/teste/miguel-cardoso.webp?v=2" alt="Miguel Cardoso — proprietário da Cardoso Estética Automotiva" width="342" height="651" loading="lazy">
         <figcaption><span class="risco" aria-hidden="true"></span>Fundador &amp; Proprietário</figcaption>
       </figure>
@@ -103,20 +104,22 @@
 
   <!-- TRABALHOS -->
   <section class="secao trabalhos">
-    <div class="wrap cabecalho-secao">
+    <div class="wrap cabecalho-secao" data-px-de="16" data-px-para="-16">
       <h2>Resultados que <span class="vermelho">falam por si</span></h2>
       <p class="sub">Carros, SUVs, caminhonetes e motos que passaram pelas nossas mãos.</p>
     </div>
-    <div class="galeria" data-loop>
-      <div class="galeria-grupo">
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-ranger-laranja.webp" alt="Ford Ranger laranja após detalhamento" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-ranger-preta.webp" alt="Ford Ranger preta com brilho de showroom" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-suv-cinza.webp" alt="SUV cinza espelhada após vitrificação" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-mercedes-preta.webp" alt="Mercedes preta com acabamento espelhado" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-chery-azul.webp" alt="Chery azul com brilho profundo" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-volvo-snow-foam.webp" alt="Volvo branca em pré-lavagem com snow foam" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-moto-honda-cb.webp" alt="Moto Honda CB após polimento técnico" loading="lazy"></button>
-        <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-hyundai-azera.webp" alt="Hyundai Azera preto em frente ao estúdio" loading="lazy"></button>
+    <div class="galeria-parallax" data-px-de="-18" data-px-para="18">
+      <div class="galeria" data-loop>
+        <div class="galeria-grupo">
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-ranger-laranja.webp" alt="Ford Ranger laranja após detalhamento" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-ranger-preta.webp" alt="Ford Ranger preta com brilho de showroom" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-suv-cinza.webp" alt="SUV cinza espelhada após vitrificação" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-mercedes-preta.webp" alt="Mercedes preta com acabamento espelhado" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-chery-azul.webp" alt="Chery azul com brilho profundo" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-volvo-snow-foam.webp" alt="Volvo branca em pré-lavagem com snow foam" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-moto-honda-cb.webp" alt="Moto Honda CB após polimento técnico" loading="lazy"></button>
+          <button class="galeria-item" type="button" data-ampliar><img src="assets/teste/trabalho-hyundai-azera.webp" alt="Hyundai Azera preto em frente ao estúdio" loading="lazy"></button>
+        </div>
       </div>
     </div>
   </section>
@@ -124,12 +127,12 @@
   <!-- CATÁLOGO -->
   <section class="secao catalogo" id="pacotes">
     <div class="wrap">
-      <div class="cabecalho-secao">
+      <div class="cabecalho-secao" data-px-de="16" data-px-para="-16">
         <h2>Selecione seu <span class="vermelho">veículo</span></h2>
         <p class="sub">Escolha o seu tipo de carro para visualizar os valores do serviço que procura</p>
       </div>
 
-      <div class="veiculos" id="veiculos">
+      <div class="veiculos" id="veiculos" data-px-de="22" data-px-para="-22">
         <article class="veiculo-card">
           <img src="assets/teste/veiculo-hatch.webp" alt="" width="720" height="900" loading="lazy">
           <h3>Hatch &amp; Compacto</h3>
@@ -168,7 +171,7 @@
         </article>
       </div>
 
-      <div class="pacotes" id="pacotes-area" hidden>
+      <div class="pacotes" id="pacotes-area" data-px-de="22" data-px-para="-22" hidden>
         <div class="pacotes-topo">
           <div class="abas" role="tablist" aria-label="Categorias de serviço">
             <button type="button" role="tab" aria-selected="true" data-aba="limpeza">Limpeza</button>
@@ -186,12 +189,12 @@
 
   <!-- AVALIAÇÕES -->
   <section class="secao avaliacoes" id="diferenciais">
-    <div class="wrap cabecalho-secao">
+    <div class="wrap cabecalho-secao" data-px-de="16" data-px-para="-16">
       <h2>O que dizem sobre a<span class="vermelho bloco">Cardoso Estética Automotiva?</span></h2>
       <p class="sub">A satisfação dos nossos clientes é o nosso maior resultado.</p>
     </div>
     <div class="wrap avaliacoes-grade">
-      <div class="avaliacoes-coluna" data-loop-vertical>
+      <div class="avaliacoes-coluna" data-px-de="22" data-px-para="-22" data-loop-vertical>
         <div class="avaliacoes-grupo">
           <article class="avaliacao"><p class="avaliacao-texto">"Excelente serviço!!"</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">MF</span><span><strong>Matheus Funchal Monteiro</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
           <article class="avaliacao"><p class="avaliacao-texto">"Profissional de qualidade, serviço de excelência, pontual, preço bom, qualidade no serviço e pós serviço pois da toda atenção com feedback.. recomendo"</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">M</span><span><strong>MARLON</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
@@ -199,14 +202,14 @@
           <article class="avaliacao"><p class="avaliacao-texto">"Deixei meu carro para fazer um serviço de lavagem, polimento, e lavagem de motor no qual foi muito bem feito."</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">JS</span><span><strong>Jairo Santos De Oliveira</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
         </div>
       </div>
-      <div class="avaliacoes-coluna" data-loop-vertical>
+      <div class="avaliacoes-coluna" data-px-de="-14" data-px-para="14" data-loop-vertical>
         <div class="avaliacoes-grupo">
           <article class="avaliacao"><p class="avaliacao-texto">"Levei meu carro na Estética Cardoso ontem e amei o resultado! 😍 Bancos limpos, cheirosos e como novos! 🚗✨ Super recomendo! 👏"</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">LP</span><span><strong>Luana Pereira</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
           <article class="avaliacao"><p class="avaliacao-texto">"Serviço excelente! O carro ficou outro depois da higienização. Teto, bancos e detalhes internos ficaram muito mais limpos, o farol voltou a ficar transparente e a limpeza do motor ficou impecável."</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">TS</span><span><strong>Thiago Sousa</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
           <article class="avaliacao"><p class="avaliacao-texto">"Trabalho impecável, meu carro 2008 parece novo depois do polimento deles, tá brilhando na rua."</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">ED</span><span><strong>EDUARDO DONNA</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
         </div>
       </div>
-      <div class="avaliacoes-coluna" data-loop-vertical>
+      <div class="avaliacoes-coluna" data-px-de="22" data-px-para="-22" data-loop-vertical>
         <div class="avaliacoes-grupo">
           <article class="avaliacao"><p class="avaliacao-texto">"Atendimento muito bom e rápido. Bem detalhista e explica todo o processo, valor justo."</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">AE</span><span><strong>André Engelhardt</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
           <article class="avaliacao"><p class="avaliacao-texto">"Parabéns ao Miguel pelo serviço e atendimento. Nota 10. Além da lavagem e vitrificação do Compass da minha esposa, que ficou ótima."</p><div class="avaliacao-autor"><span class="avatar" aria-hidden="true">CM</span><span><strong>Carlos MP</strong><span class="estrelas" aria-label="5 de 5 estrelas">★★★★★</span></span></div></article>
@@ -219,7 +222,7 @@
   <!-- LOCALIZAÇÃO -->
   <section class="secao localizacao" id="localizacao">
     <div class="wrap localizacao-grade">
-      <div>
+      <div data-px-de="12" data-px-para="-12">
         <h2>Onde a mágica<span class="vermelho bloco">acontece.</span></h2>
         <p class="sub">Estamos localizados em um ponto estratégico de Vitória para melhor te atender. Venha nos visitar ou agende sua busca e entrega.</p>
         <div class="endereco">
@@ -231,7 +234,7 @@
           <a class="btn-contorno" href="https://www.google.com/maps/search/?api=1&amp;query=R.%20L%C3%A9a%2C%20268%20%E2%80%94%20Santa%20Martha%2C%20Vit%C3%B3ria%20-%20ES%2C%2029046-685" target="_blank" rel="noopener">Abrir no Google Maps</a>
         </div>
       </div>
-      <div class="mapa">
+      <div class="mapa" data-px-de="26" data-px-para="-26">
         <iframe title="Mapa — Cardoso Estética Automotiva, R. Léa, 268, Santa Martha, Vitória - ES" src="https://www.google.com/maps?q=R.%20L%C3%A9a%2C%20268%20%E2%80%94%20Santa%20Martha%2C%20Vit%C3%B3ria%20-%20ES%2C%2029046-685&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
       </div>
     </div>
@@ -290,5 +293,6 @@
 </div>
 
 <script src="js/teste.js?v=2" defer></script>
+<script src="js/teste-motion-loader.js?v=1" defer></script>
 </body>
 </html>
