@@ -108,12 +108,12 @@ h3{font-size:1.25rem;font-weight:750}
 .selo-icone svg{width:24px;height:24px}
 .selo small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--texto-3);line-height:1.2}
 .selo strong{font-family:var(--display);font-style:italic;font-stretch:112%;text-transform:uppercase;font-size:1.02rem;font-weight:800;line-height:1.2}
-.quem-foto{position:relative;max-width:480px;margin:0 auto;width:100%}
+.quem-foto{position:relative;max-width:360px;margin:0 auto;width:100%}
 .quem-foto::before{content:"";position:absolute;inset:-30px;background:radial-gradient(closest-side,rgba(164,19,28,.26),transparent);filter:blur(24px)}
-.quem-foto img{position:relative;width:100%;height:auto;object-fit:cover;clip-path:polygon(6% 0,100% 0,100% 100%,0 100%);
-  -webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);
-  mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
-.quem-foto figcaption{position:relative;display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--texto);margin-top:-30px;padding-left:6px}
+.quem-foto img{position:relative;width:100%;height:auto;
+  -webkit-mask-image:linear-gradient(to bottom,#000 90%,transparent 100%);
+  mask-image:linear-gradient(to bottom,#000 90%,transparent 100%)}
+.quem-foto figcaption{position:relative;display:flex;align-items:center;gap:12px;text-transform:uppercase;letter-spacing:.22em;font-size:.72rem;font-weight:700;color:var(--texto);margin-top:-34px;padding-left:6px}
 
 /* trabalhos: mosaico em loop, tamanhos variados */
 .trabalhos{padding-bottom:110px}
