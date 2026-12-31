@@ -179,8 +179,10 @@ form.orcamento{display:grid;gap:16px}
 .legal h2{font-size:1.5rem;margin:38px 0 12px}
 .legal p,.legal li{color:var(--texto-2)}
 .legal ul{padding-left:22px;display:grid;gap:8px;margin:12px 0}
-/* reveals (Theatre assume; sem JS fica visivel) */
-html.anim-pendente [data-anim="reveal"]{opacity:0;transform:translateY(28px)}
+/* reveals: anti-flash so transform, opacidade 1 (texto pinta de imediato);
+   o Theatre assume com o mesmo deslocamento e leva a 0 na rolagem */
+html.anim-pendente [data-anim="reveal"]{opacity:1;transform:translateY(28px)}
+[data-anim="reveal"].reveal-animando{transition:none}
 @media (max-width:1020px){
 .grade-servicos{grid-template-columns:repeat(2,1fr)}
 .galeria{grid-template-columns:repeat(2,1fr)}
